@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>About | Matanzas Movement Collective</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Learn about Matanzas Movement Collective, an adult contemporary dance space in NE Florida focused on expression before technique and soul-feeding classes for adults." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Glacial+Indifference:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #05060a;
+      --bg-soft: #10121a;
+      --fg: #f7f7ff;
+      --fg-soft: #c4c4d0;
+      --accent: #f36b3b;
+      --border: #292c37;
+      --max-width: 1100px;
+      --font-body: "Glacial Indifference", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-display: "Abang", "Glacial Indifference", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-body);
+      background: radial-gradient(circle at top, #191d2a 0, #05060a 55%);
+      color: var(--fg);
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 100%; display: block; }
+
+    /* Header / nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: linear-gradient(to bottom, rgba(5,6,10,0.98), rgba(5,6,10,0.9));
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.6rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .logo-box {
+      width: 150px;
+      height: 48px;
+      background: #000;
+      border-radius: 6px;
+      padding: 4px 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #fff;
+    }
+
+    .brand-tagline {
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #a2a2b4;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .nav-links a {
+      color: #f7f7ff;
+      position: relative;
+      padding-bottom: 0.15rem;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background: var(--accent);
+      transition: width 0.16s ease;
+    }
+
+    .nav-links a:hover::after { width: 100%; }
+
+    /* Layout */
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 2.8rem 1.25rem 3rem;
+    }
+
+    section + section {
+      margin-top: 2.4rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 2.4rem;
+    }
+
+    h1, h2, h3 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--fg);
+    }
+
+    h1 { font-size: 1.5rem; margin-bottom: 0.75rem; }
+    h2 { font-size: 1.1rem; margin-bottom: 1rem; }
+    h3 { font-size: 0.9rem; margin-bottom: 0.4rem; color: var(--fg-soft); }
+
+    p {
+      font-size: 0.96rem;
+      color: var(--fg-soft);
+      margin-bottom: 0.65rem;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      font-size: 0.7rem;
+      color: #8b8ba0;
+      margin-bottom: 0.45rem;
+    }
+
+    ul {
+      margin-left: 1.2rem;
+      color: var(--fg-soft);
+    }
+
+    footer {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 1.4rem 1.25rem 2rem;
+      color: #a4a4bf;
+      font-size: 0.8rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 780px) {
+      .nav { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="nav-left">
+      <div class="logo-box">
+        <!-- Same logo file you used on index.html -->
+        <img src="images/mmc-logo.png" alt="Matanzas Movement Collective logo">
+      </div>
+      <div class="brand-text">
+        <div class="brand-name">Matanzas Movement Collective</div>
+        <div class="brand-tagline">Adult Contemporary Dance Classes</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="classes.html">Classes</a>
+      <a href="registration.html">Registration</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="eyebrow">About the collective</div>
+    <h1>Adult contemporary dance in NE Florida.</h1>
+    <p>
+      Matanzas Movement Collective is an adult contemporary dance space in NE Florida, serving St. Augustine and the 210 corridor. 
+      Classes are designed for adults who want a meaningful, expressive movement practice rooted in contemporary dance—without the pressure of competition or perfection.
+    </p>
+    <p>
+      Every class blends grounded contemporary technique, phrase work, and improvisation with space to explore. 
+      The goal is to leave class more grounded, sweaty, and creatively awake than when you walked in.
+    </p>
+  </section>
+
+  <section>
+    <div class="eyebrow">Philosophy</div>
+    <h2>Expression before technique.</h2>
+    <p>
+      Technique matters, but it is not the point. At Matanzas Movement Collective, technique supports expression rather than limiting who belongs in the room. 
+      Combinations are built in layers so brand‑new movers and returning dancers can work side by side.
+    </p>
+    <p>
+      Music, pacing, and language are chosen to create a studio environment that feels safe enough for risk. 
+      You are encouraged to listen inward, make choices, and let your own movement instincts have a voice.
+    </p>
+  </section>
+
+  <section>
+    <div class="eyebrow">Who it’s for</div>
+    <h2>Adult dancers &amp; new movers.</h2>
+    <p>These classes are ideal if you:</p>
+    <ul>
+      <li>Grew up dancing and miss being in contemporary class.</li>
+      <li>Are returning to dance after years away and want a pressure‑free space.</li>
+      <li>Come from another movement form—yoga, fitness, theater—and are curious about contemporary.</li>
+      <li>Have always wanted to dance but never felt like there was a class “for you.”</li>
+    </ul>
+  </section>
+
+  <section>
+    <div class="eyebrow">Faculty</div>
+    <h2>About John Smith.</h2>
+    <p>
+      John Smith trained in multiple styles—contemporary, jazz, ballet, and hip hop—before earning a degree in dance from The University of Texas at Austin. 
+      His classes are technically thoughtful, musically rich, and grounded in storytelling through the body.
+    </p>
+    <p>
+      John breaks phrase work into accessible layers, offers variations for different bodies, and invites dancers to find their own voice inside the choreography 
+      instead of chasing a single “right” version.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <div>© <span id="year"></span> Matanzas Movement Collective</div>
+  <div>Adult contemporary dance classes in NE Florida.</div>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

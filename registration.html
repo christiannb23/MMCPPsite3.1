@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Registration | Matanzas Movement Collective</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Register for Matanzas Movement Collective adult contemporary dance classes in NE Florida. Reserve your spot and share your dance background." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Glacial+Indifference:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #05060a;
+      --bg-soft: #10121a;
+      --fg: #f7f7ff;
+      --fg-soft: #c4c4d0;
+      --accent: #f36b3b;
+      --border: #292c37;
+      --max-width: 1100px;
+      --font-body: "Glacial Indifference", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-display: "Abang", "Glacial Indifference", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: var(--font-body);
+      background: radial-gradient(circle at top, #191d2a 0, #05060a 55%);
+      color: var(--fg);
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    img { max-width: 100%; display: block; }
+
+    /* Header / nav */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: linear-gradient(to bottom, rgba(5,6,10,0.98), rgba(5,6,10,0.9));
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      backdrop-filter: blur(14px);
+    }
+
+    .nav {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0.6rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    .nav-left {
+      display: flex;
+      align-items: center;
+      gap: 0.9rem;
+    }
+
+    .logo-box {
+      width: 150px;
+      height: 48px;
+      background: #000;
+      border-radius: 6px;
+      padding: 4px 6px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #fff;
+    }
+
+    .brand-tagline {
+      font-size: 0.65rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #a2a2b4;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+      font-family: var(--font-display);
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+    }
+
+    .nav-links a {
+      color: #f7f7ff;
+      position: relative;
+      padding-bottom: 0.15rem;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 1px;
+      background: var(--accent);
+      transition: width 0.16s ease;
+    }
+
+    .nav-links a:hover::after { width: 100%; }
+
+    /* Layout */
+    main {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 2.8rem 1.25rem 3rem;
+    }
+
+    section + section {
+      margin-top: 2.4rem;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      padding-top: 2.4rem;
+    }
+
+    h1, h2 {
+      font-family: var(--font-display);
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--fg);
+    }
+
+    h1 { font-size: 1.5rem; margin-bottom: 0.75rem; }
+    h2 { font-size: 1.1rem; margin-bottom: 1rem; }
+
+    p {
+      font-size: 0.96rem;
+      color: var(--fg-soft);
+      margin-bottom: 0.65rem;
+    }
+
+    .eyebrow {
+      text-transform: uppercase;
+      letter-spacing: 0.22em;
+      font-size: 0.7rem;
+      color: #8b8ba0;
+      margin-bottom: 0.45rem;
+    }
+
+    input, select, textarea {
+      font-family: var(--font-body);
+      font-size: 0.92rem;
+      background: var(--bg-soft);
+      color: var(--fg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.6rem;
+    }
+
+    input::placeholder, textarea::placeholder {
+      color: #7d7d95;
+    }
+
+    label {
+      font-size: 0.86rem;
+      color: var(--fg-soft);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.7rem 1.6rem;
+      border-radius: 999px;
+      border: 1px solid var(--accent);
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      background: var(--accent);
+      color: #111;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    footer {
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 1.4rem 1.25rem 2rem;
+      color: #a4a4bf;
+      font-size: 0.8rem;
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    @media (max-width: 780px) {
+      .nav { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav">
+    <div class="nav-left">
+      <div class="logo-box">
+        <img src="images/mmc-logo.png" alt="Matanzas Movement Collective logo">
+      </div>
+      <div class="brand-text">
+        <div class="brand-name">Matanzas Movement Collective</div>
+        <div class="brand-tagline">Adult Contemporary Dance Classes</div>
+      </div>
+    </div>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="classes.html">Classes</a>
+      <a href="registration.html">Registration</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="eyebrow">Registration</div>
+    <h1>Reserve your spot in class.</h1>
+    <p>
+      Complete the form below to register for adult contemporary dance classes with Matanzas Movement Collective in NE Florida. 
+      This form sends your details so you can receive confirmation, payment options, and studio information.
+    </p>
+  </section>
+
+  <section>
+    <!-- Update the email address to your own before going live -->
+    <form action="mailto:youremail@example.com" method="post" enctype="text/plain" style="max-width:600px;margin-top:1.2rem;">
+      <label>
+        Full Name<br>
+        <input type="text" name="name" required style="width:100%;margin:0.25rem 0 0.9rem;">
+      </label>
+
+      <label>
+        Email Address<br>
+        <input type="email" name="email" required style="width:100%;margin:0.25rem 0 0.9rem;">
+      </label>
+
+      <label>
+        Phone Number (optional)<br>
+        <input type="text" name="phone" style="width:100%;margin:0.25rem 0 0.9rem;">
+      </label>
+
+      <label>
+        Which class are you interested in?<br>
+        <select name="class_preference" required style="width:100%;margin:0.25rem 0 0.9rem;">
+          <option value="">Select a class</option>
+          <option>Thursdays · 7–9 PM · Perla Ballet · St. Augustine</option>
+          <option>Evenings · 5–7 PM · Heather Loveland Dance Academy 210</option>
+          <option>Either / both · please advise</option>
+        </select>
+      </label>
+
+      <label>
+        Are you interested in drop‑in or a 6‑class punch card?<br>
+        <select name="pricing_option" required style="width:100%;margin:0.25rem 0 0.9rem;">
+          <option value="">Select an option</option>
+          <option>Drop‑in · $30 per class</option>
+          <option>6‑Class Punch Card · $150</option>
+          <option>Unsure · please advise</option>
+        </select>
+      </label>
+
+      <label>
+        Briefly share your dance or movement background.<br>
+        <textarea name="background" rows="4" style="width:100%;margin:0.25rem 0 0.9rem;"></textarea>
+      </label>
+
+      <label>
+        Anything else you would like John to know before class?<br>
+        <textarea name="notes" rows="3" style="width:100%;margin:0.25rem 0 1.1rem;"></textarea>
+      </label>
+
+      <button type="submit" class="btn">Submit registration</button>
+    </form>
+
+    <p style="margin-top:1rem;font-size:0.85rem;color:#9a9ab2;">
+      After submitting, you will receive a confirmation email. 
+      If you do not see it within 24 hours, please check your spam folder or reach out directly.
+    </p>
+  </section>
+</main>
+
+<footer>
+  <div>© <span id="year"></span> Matanzas Movement Collective</div>
+  <div>Adult contemporary dance classes in NE Florida.</div>
+</footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
